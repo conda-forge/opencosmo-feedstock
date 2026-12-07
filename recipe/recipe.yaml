@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opencosmo
-  version: "1.4.7"
+  version: "1.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/ArgonneCPAC/OpenCosmo/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 23369a6d3291235eaea2320d1fe914b744e96e3c838c6e87a05d746fd7f3c826
+  sha256: b13df6b6b477b066a0449cebaf94574259de61c8846256299d3fc10efc89864b
 
 build:
   number: 0
