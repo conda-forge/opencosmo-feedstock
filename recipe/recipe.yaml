@@ -13,7 +13,7 @@ source:
   sha256: b13df6b6b477b066a0449cebaf94574259de61c8846256299d3fc10efc89864b
 
 build:
-  number: 0
+  number: 1
   skip:
     - win
     - match(python, "<3.12")
